@@ -1,5 +1,8 @@
 {
   "trailingSlash": false,
+  "rewrites": [
+    { "source": "/group-interview", "destination": "/group-interview.html" }
+  ],
   "headers": [
     {
       "source": "/(.*)",
